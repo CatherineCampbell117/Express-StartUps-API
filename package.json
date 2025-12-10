@@ -1,0 +1,17 @@
+{
+    "name": "express-startup-api",
+    "version": "1.0.0",
+    "description": "a dataset of the world’s most promising startups",
+    "license": "ISC",
+    "author": "Catherine Campbell",
+    "type": "module",
+    "main": "server.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "express": "^5.2.1"
+    }
+}
